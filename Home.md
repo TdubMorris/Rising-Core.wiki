@@ -1,3 +1,3 @@
-Welcome to the Rising-Core wiki!
+# Welcome to the Rising-Core wiki!
 
 Rising Core is a TTRPG + VTTRPG system designed with simplicity, game balance, and ccomprehensive rules in mind. It iterates off the systems established by D&D5e, while taking inspiration from both the real world and fantasy/sci-fi fiction. The basic ruleset doesn't include any items, spells, settings, or flavor. The system is stripped down in this way to provide a core ruleset adaptable to any kind of game you want to play, from a heroic high fantasy campaign to a mystery horror one-shot, to a realistic futuristic sci-fi campaign.
