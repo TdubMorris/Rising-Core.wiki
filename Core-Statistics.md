@@ -50,11 +50,11 @@ It is their ability to stay in control of themselves. The Willpower stat isn't u
 ___
 # Saving Throws
 
-Each creature in Rising Core has 6 stats called "saving throws". These are not skill checks, but are instead called for on a reactionary basis when creatures need to resist something, whether it be being blown off a balcony, dodging a lightning bolt, resisting poisons, resisting mind control, resisting a siren's call, or keeping yourself together. Each core stat has an associated saving throw, which usually has the same bonus as the stat itself. Saving throws can have a "proficiency" tag, which means creatures who make that saving throw have proficiency in that saving throw, and have a +2 bonus to that saving throw.
+Each creature in Rising Core has 6 stats called "saving throws". These are not skill checks, but are instead reactions when creatures need to resist something, whether it be being blown off a balcony, dodging a lightning bolt, resisting poisons, resisting mind control, resisting a siren's call, or keeping yourself together. Each core stat has an associated saving throw, which usually has the same bonus as the stat itself. Moreover, saving throws are often used to avoid a negative effect. Saving throws can have a "proficiency" tag, which means creatures who make that saving throw have proficiency in that saving throw, and have a +2 bonus to that saving throw.
 ___
 # Skill Checks
 
-Each creature also has 5 skills by default, which are each influenced by one of the core stats. They are often predictable in the sense that you know at least several rounds beforehand when one might be presented. They represent things like identifying objects, disarming traps, hiding, socializing, and other things that take time.
+Each creature also has 5 skills by default, which are each influenced by one of the core stats. When a skill check is asked for is often predictable in the sense that you know at least several rounds beforehand when one might be presented. Skill checks also often occur whe na creature needs to do something beneficial, such as identifying objects, disarming traps, hiding, socializing, and other things that take time or are beneficial in some way.
 
 ### Stealth
 
