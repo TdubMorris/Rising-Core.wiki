@@ -34,7 +34,7 @@ The Willpower statistic measures your character's ability to resist mental attac
 
 Each creature in Rising Core has 6 stats called "saving throws". These are not skill checks, but are instead called for on a reactionary basis when creatures need to resist something, whether it be being blown off a balcony, dodging a lightning bolt, resisting poisons, resisting mind control, resisting a siren's call, or keeping yourself together. Each core stat has an associated saving throw, which usually has the same bonus as the stat itself. Saving throws can have a "proficiency" tag, which means creatures who make that saving throw have proficiency in that saving throw, and have a +2 bonus to that saving throw.
 
-## Skill Checks
+# Skill Checks
 
 Each creature also has 5 skills by default, which are each influenced by one of the core stats. They are often predictable in the sense that you know at least several rounds beforehand when one might be presented. They represent things like identifying objects, disarming traps, hiding, socializing, and other things that take time.
 
