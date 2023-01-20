@@ -1,18 +1,19 @@
 # The Core Statistics
 
 Rising Core has 6 basic statistics: 
-Strength, Dexterity, Constitution, Intelligence, Charisma, and Willpower. 
+
+- Strength 
+- Dexterity
+- Constitution 
+- Intelligence
+- Charisma
+- Willpower
 
 These are some of the most important stats your character can have, and define what they can be good at. 
 
-The average stat is a +0 for the playable races, with values above and below that. These stats are used directly, and represent the modifiers applied to various things from spellcasting to weapon attacks to skill checks.
+The average stat is a `+0` for the playable races, with values above and below that. These stats are used directly, and represent the modifiers applied to various things from spellcasting to weapon attacks to skill checks.
 
-Every creature, monster, NPC, and PC has these 6 stats that determine their broad abilities, as well as their saving throws.
-
-
-<div style="page-break-after: always;"></div>
-<div style="page-break-after: always;"></div>
-<div style="page-break-after: always;"></div>
+Every **creature, monster, NPC, and player** has these 6 stats that determine their broad abilities, as well as their saving throws.
 
 ## Strength
 
