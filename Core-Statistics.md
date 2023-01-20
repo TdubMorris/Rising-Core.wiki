@@ -2,7 +2,7 @@
 
 Rising Core has 6 basic statistics: 
 
-- Strength 
+- [Strength](https://github.com/TdubMorris/Rising-Core/wiki/Core-Statistics/#strength) 
 - Dexterity
 - Constitution 
 - Intelligence
