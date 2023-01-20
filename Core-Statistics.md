@@ -25,7 +25,9 @@ Since it isn't very complex, it doesn't really have skills that can be improved 
 
 ## Dexterity
 
-The Dexterity statistic measures your character's hand-eye coordination, ability to dodge, crawl, sneak, among other things. Dexterity is used to calculate your character's AC, their Initiative, their Stealth skill, and whatever else the GM decides to create. A high dexterity allows your character to dodge others' attacks, hide from them, steal things, disarm traps, and more.
+The Dexterity statistic measures your character's **hand-eye coordination**, ability to dodge, crawl, sneak, among other things. 
+
+Dexterity is used to calculate your character's AC, their Initiative, their Stealth skill, and whatever else the GM decides to create. A high dexterity allows your character to dodge others' attacks, hide from them, steal things, disarm traps, and more.
 
 ## Constitution
 
