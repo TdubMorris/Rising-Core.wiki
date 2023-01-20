@@ -6,7 +6,7 @@
 - [Dexterity](https://github.com/TdubMorris/Rising-Core/wiki/Core-Statistics/#dexterity)
 - [Constitution](https://github.com/TdubMorris/Rising-Core/wiki/Core-Statistics/#constitution)
 - [Intelligence](https://github.com/TdubMorris/Rising-Core/wiki/Core-Statistics/#intelligence)
-- [Charisma](https://https://github.com/TdubMorris/Rising-Core/wiki/Core-Statistics/#charisma)
+- [Charisma](https://github.com/TdubMorris/Rising-Core/wiki/Core-Statistics/#charisma)
 - [Willpower](https://github.com/TdubMorris/Rising-Core/wiki/Core-Statistics/#willpower)
 
 These are some of the most important stats your character can have, and define what they can be good at. 
