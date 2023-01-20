@@ -15,7 +15,7 @@ The average stat is a `+0` for the playable races, with values above and below t
 
 Every **creature, monster, NPC, and player** has these 6 stats that determine their broad abilities, as well as their saving throws.
 
-## Strength
+### Strength
 
 The Strength statistic measures your character's ability to **jump gaps, make melee attacks, grab other creatures**, among other things. 
 
@@ -23,28 +23,30 @@ A high strength allows your character to pick up other creatures, clear large ga
 
 Since it isn't very complex, it doesn't really have skills that can be improved upon without also improving everything else strength related - everything strength related is just strength.
 
-## Dexterity
+### Dexterity
 
 The Dexterity statistic measures your character's **hand-eye coordination, ability to dodge, crawl, sneak**, among other things. 
 
 Dexterity is used to calculate your character's AC, their Initiative, their Stealth skill, and whatever else the GM decides to create. A high dexterity allows your character to dodge others' attacks, hide from them, steal things, disarm traps, and more.
 
-## Constitution
+### Constitution
 
-The Constitution statistic measures your character's ability to resist things, their endurance, and max health. Constitution is used for your  healing from potions, and enduring hard climbs. A high constitution allows your character to sprint further, take more hits, heal better, and more. Like strength, constitution has no associated skills.
+The Constitution statistic measures your character's **ability to resist things, their endurance, and max health**. Constitution is used for your  healing from potions, and enduring hard climbs. A high constitution allows your character to sprint further, take more hits, heal better, and more. Like strength, constitution has no associated skills.
 
-## Intelligence
+### Intelligence
 
 The Intelligence statistic measures your character's general intellect; their knowledge base, ability to learn, ability to notice things, and how much they can remember. Intelligence is used for the arcana (or technology, if you're in a sci-fi universe) skill, their knowledge skill, and their perception skill.
 
-## Charisma
+### Charisma
 
-The Charisma statistic measures your character's social skills; their ability to decieve, notice when others are lying, navigate tricky social encounters, and make some friends. Charisma is used for the social skill.
+The Charisma statistic measures your character's social skills; their ability to deceive, notice when others are lying, navigate tricky social encounters, and make some friends. Charisma is used for the social skill.
 While Charisma measures your social skills, it shouldn't be used in place of actual roleplay. Talking to the local king to convince him to fund your expedition should not be "I walk in to the throne room, and try to convince him to fund my expedition. I got an 18". It should look more like the player actually saying what their character says, the GM roleplays as the king, and depending on how well the player roleplays and how convincing their argument is determines the difficulty of their social check.
 
-## Willpower
+### Willpower
 
-The Willpower statistic measures your character's ability to resist mental attack, resist mind control, rsist death, and resist forceful teleportation. It is their ability to stay in control of themselves. The Willpower stat isn't used much outside of its associated saving throw, and as such, doesn't have an associated skill for it.
+The Willpower statistic measures your character's ability to resist **mental attack, mind control, death, and forceful teleportation**. 
+
+It is their ability to stay in control of themselves. The Willpower stat isn't used much outside of its associated saving throw, and as such, doesn't have an associated skill for it.
 
 # Saving Throws
 
