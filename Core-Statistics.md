@@ -17,7 +17,11 @@ Every **creature, monster, NPC, and player** has these 6 stats that determine th
 
 ## Strength
 
-The Strength statistic measures your character's ability to jump gaps, make melee attacks, grab other creatures, among other things. A high strength allows your character to pick up other creatures, clear large gaps, hit with swords, escape other creature's grabs, and more. Since it isn't very complex, it doesn't really have skills that can be improved upon without also improving everything else strength related - everything strength related is just strength.
+The Strength statistic measures your character's ability to **jump gaps, make melee attacks, grab other creatures**, among other things. 
+
+A high strength allows your character to pick up other creatures, clear large gaps, hit with swords, escape other creature's grabs, and more. 
+
+Since it isn't very complex, it doesn't really have skills that can be improved upon without also improving everything else strength related - everything strength related is just strength.
 
 ## Dexterity
 
