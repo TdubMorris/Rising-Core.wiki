@@ -1,6 +1,6 @@
 # The Core Statistics
 
-Rising Core has 6 basic statistics: 
+**Rising Core has 6 basic statistics:**
 
 - [Strength](https://github.com/TdubMorris/Rising-Core/wiki/Core-Statistics/#strength) 
 - Dexterity
