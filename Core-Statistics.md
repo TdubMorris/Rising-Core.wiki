@@ -8,7 +8,12 @@ These are some of the most important stats your character can have, and define w
 The average stat is a +0 for the playable races, with values above and below that. These stats are used directly, and represent the modifiers applied to various things from spellcasting to weapon attacks to skill checks.
 
 Every creature, monster, NPC, and PC has these 6 stats that determine their broad abilities, as well as their saving throws.
----
+
+
+<div style="page-break-after: always;"></div>
+<div style="page-break-after: always;"></div>
+<div style="page-break-after: always;"></div>
+
 ## Strength
 
 The Strength statistic measures your character's ability to jump gaps, make melee attacks, grab other creatures, among other things. A high strength allows your character to pick up other creatures, clear large gaps, hit with swords, escape other creature's grabs, and more. Since it isn't very complex, it doesn't really have skills that can be improved upon without also improving everything else strength related - everything strength related is just strength.
