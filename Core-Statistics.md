@@ -3,7 +3,7 @@
 **Rising Core has 6 basic statistics:**
 
 - [Strength](https://github.com/TdubMorris/Rising-Core/wiki/Core-Statistics/#strength) 
-- [Dextarity](https://github.com/TdubMorris/Rising-Core/wiki/Core-Statistics/#dextarity)
+- [Dexterity](https://github.com/TdubMorris/Rising-Core/wiki/Core-Statistics/#dexterity)
 - [Constitution](https://github.com/TdubMorris/Rising-Core/wiki/Core-Statistics/#constitution)
 - [Intelligence](https://github.com/TdubMorris/Rising-Core/wiki/Core-Statistics/#intelligence)
 - [Charisma](https://https://github.com/TdubMorris/Rising-Core/wiki/Core-Statistics/#charisma)
