@@ -30,7 +30,7 @@ While Charisma measures your social skills, it shouldn't be used in place of act
 
 The Willpower statistic measures your character's ability to resist mental attack, resist mind control, rsist death, and resist forceful teleportation. It is their ability to stay in control of themselves. The Willpower stat isn't used much outside of its associated saving throw, and as such, doesn't have an associated skill for it.
 
-## Saving Throws
+# Saving Throws
 
 Each creature in Rising Core has 6 stats called "saving throws". These are not skill checks, but are instead called for on a reactionary basis when creatures need to resist something, whether it be being blown off a balcony, dodging a lightning bolt, resisting poisons, resisting mind control, resisting a siren's call, or keeping yourself together. Each core stat has an associated saving throw, which usually has the same bonus as the stat itself. Saving throws can have a "proficiency" tag, which means creatures who make that saving throw have proficiency in that saving throw, and have a +2 bonus to that saving throw.
 
