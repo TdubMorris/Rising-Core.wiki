@@ -54,7 +54,9 @@ Each creature in Rising Core has 6 stats called "saving throws". These are not s
 ___
 # Skill Checks
 
-Each creature also has 5 skills by default, which are each influenced by one of the core stats. When a skill check is asked for is often predictable in the sense that you know at least several rounds beforehand when one might be presented. Skill checks also often occur whe na creature needs to do something beneficial, such as identifying objects, disarming traps, hiding, socializing, and other things that take time or are beneficial in some way.
+Each creature also has 5 skills by default, which are each influenced by one of the core stats. When a skill check is asked for is often predictable in the sense that you know at least several rounds beforehand when one might be presented. Skill checks also often occur when a creature needs to do something beneficial, such as identifying objects, disarming traps, hiding, socializing, and other things that take time or are beneficial in some way.
+
+Each of the creature's Core Statistics can also be used in skill checks by themselves. A good example is a Strength Check. Strength isn't a skill like the skills below, but it can still be used in a Strength Check. In order to make a Strength Check, just roll and add your Strength stat.
 
 ### Stealth
 
@@ -74,4 +76,8 @@ The Perception skill is your characters ability to notice things, from secret do
 
 ### Social
 
-The Social skill measures your character's ability to lie, perform, intimidate, persuade, and anywhere where you're talking to others. It is not a skill whic his rolled by itself to determine success, social rolls must be accompanied by roleplaying.
+The Social skill measures your character's ability to lie, perform, intimidate, persuade, and anywhere where you're talking to others. It is not a skill which is rolled by itself to determine success, social rolls must be accompanied by roleplaying.
+
+# Using Core Statistics and making Skill Checks and Saving Throws
+
+Rising Core's skill checks, saving throws, and attack rolls are based on a 2d8 system, so you roll 2 dice with 8 sides each, and add the results together, along with any other modifiers.
