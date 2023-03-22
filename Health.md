@@ -1,0 +1,17 @@
+# Health in Rising Core
+
+Health in Rising Core is very simple. Each creature, enemy, monster, vehicle, NPC, and in some cases objects, has Hit Points. These represent how much damage something can sustain before it breaks or dies. Higher level creatures and stronger objects can sustain more damage, and so they have more Hit Points.
+
+Many large objects like buildings or vehicles often have multiple sets of Hit Points, one set for each major component. For xample, a starship could have a large pool of Hit Points for its hull, and a smaller number for its shields, weapons, and engine systems.
+
+## The basic Health system
+
+There are several different values for a given pool of Hit Points. There is a main pool, a maximum value, and temporary hit points. The main pool of hit points is very simple: nothing can have more of these hit points than the maximum value, and reaching 0 means bad things happen. For creatures, they usually die, and objects usually break or become nonfunctional. The maximum value can be raised or lowered by various effects. Nothing can have negative hit points, so when 0 is reached, it stays at 0.
+
+Temporary Hit Points are the only way to have more Hit Points than the maximum value. Whenever a creature has Temporary Hit Points, those deplete before normal Hit Points, and any leftover damage carries into the pool of normal Hit Points. Nothing can have more than one set of Temporary Hit Points, and whenever something gets a new set of Temporary Hit Points, it must decide whether to keep the original amount or the new (potentially higher) amount. Objects can't make this decision, so they automatically get the higher amount. An object's lost Temporary Hit Points can only be restored by granting it new Temporary Hit Points, not through healing. Many sources for Temporary Hit Points have a duration, and when that duration ends, the object loses its Temporary Hit Points.
+
+## Creatures at 0 Hit Points & Death Rolls
+
+Whenever a creature's Hit Points drop to 0, creatures die, with one notable exception: Player Characters and sometimes important NPCs get what's called a Death Roll. For as long as a creature remains at 0 Hit Points, it rolls a d20 at the end of its turn, and add the values of consecutive Death Rolls (called the Death Roll Total). After 5, check the total. If it's below a 50, the creature is dead, and if it's above 50, the creature sabilizes and stops making Death Rolls. During this time a creature remains unconscious and can't take any actions of any kind, other than to make Death Rolls. Any time a creature takes damage while making Death Rolls, that creature must subtract half the damage (after resistances and immunities) from their Death Roll Total. Any time a creature making Death Rolls recieves Hit Points via healing (Temporary Hit Points don't count), they regain the health given, wake up, and stop making Death Rolls. If a creature wants to save someone making Death Rolls but doesn't have a way to heal them, they can make a raw Intelligence check and add the result to their Death Roll Total.
+
+However, death is not always the end! In most settings, it's entirely possible to raise the souls of intelligent, dead creatures and return them to life, often with side effects and other requirements. Raising the dead is an ordeal, but totally feasible. In all cases, a creature who dies of old age can't be ressurected, and in most settings, neither can creatures who died many times.
